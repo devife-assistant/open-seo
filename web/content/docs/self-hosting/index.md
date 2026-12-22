@@ -36,3 +36,7 @@ Search Console is optional and works in self-hosted deployments using your own G
 ### Google Analytics
 
 Google Analytics is optional too and uses your own Google OAuth client. See the [Google Analytics guide on GitHub](https://github.com/every-app/open-seo/blob/main/docs/SELF_HOSTING_GOOGLE_ANALYTICS.md).
+
+## Agent plugins
+
+The OpenSEO agent plugins point at the hosted MCP server by default. When you self-host, give your agent your instance's address followed by `/mcp` instead. See the [MCP docs](/docs/mcp) for per-client setup.

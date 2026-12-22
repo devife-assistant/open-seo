@@ -24,6 +24,25 @@ To check the connection without using credits, ask: "Use OpenSEO to check my con
 
 You need an OpenSEO account. The plugin package is free and open source. Hosted OpenSEO plans and usage credits are described at [openseo.so/pricing](https://openseo.so/pricing), and OpenSEO can also be [self-hosted](https://github.com/every-app/open-seo#self-hosting).
 
+## Self-hosted instances
+
+The plugin connects to the hosted MCP server at `https://app.openseo.so/mcp`. If you self-host OpenSEO, point the plugin at your own instance by overriding the server URL in your OpenClaw config (`~/.openclaw/openclaw.json`). Use your instance's address followed by `/mcp`:
+
+```json5
+{
+  mcp: {
+    servers: {
+      openseo: {
+        transport: "streamable-http",
+        url: "https://seo.example.com/mcp"
+      }
+    }
+  }
+}
+```
+
+Then sign in from Settings, Plugins, OpenSEO as usual.
+
 ## Try it
 
 - "Research keywords for my website and shortlist the best opportunities."
